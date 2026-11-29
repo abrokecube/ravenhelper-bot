@@ -75,6 +75,9 @@ skill_map = {
     "brew": Skills.Alchemy,
     "alch": Skills.Alchemy,
     
+    "Taming": Skills.Taming,
+    "tame": Skills.Taming,
+    
     "all": Skills.All,
     
     "level": 'level',

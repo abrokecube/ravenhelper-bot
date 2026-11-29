@@ -17,7 +17,8 @@ skill_contractions = {
     Skills.Ranged: "Range",
     Skills.Healing: "Heal",
     Skills.Sailing: "Sail",
-    Skills.Slayer: "Slay"
+    Skills.Slayer: "Slay",
+    Skills.Taming: "Tame",
 }
 material_names = {
     ItemMaterials.Bronze: "Bronze",
